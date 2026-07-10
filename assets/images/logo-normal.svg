@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" width="100%" height="100%">
+  <!-- Outer Ring (Classic Brewery Badge shape) -->
+  <circle cx="50" cy="50" r="46" stroke="#8C381E" stroke-width="3" />
+  <circle cx="50" cy="50" r="42" stroke="#B85C1C" stroke-width="1.5" stroke-dasharray="3 3" />
+
+  <!-- Barley/Wheat Stalks (Left & Right framing) -->
+  <g stroke="#B85C1C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left Stalk -->
+    <path d="M25 65 C23 55, 23 45, 27 35" />
+    <path d="M27 35 L24 32 M27 35 L30 33" />
+    <path d="M26 42 L22 39 M26 42 L29 40" />
+    <path d="M25 49 L21 46 M25 49 L28 47" />
+    <path d="M25 56 L21 53 M25 56 L28 54" />
+
+    <!-- Right Stalk -->
+    <path d="M75 65 C77 55, 77 45, 73 35" />
+    <path d="M73 35 L76 32 M73 35 L70 33" />
+    <path d="M74 42 L78 39 M74 42 L71 40" />
+    <path d="M75 49 L79 46 M75 49 L72 47" />
+    <path d="M75 56 L79 53 M75 56 L72 54" />
+  </g>
+
+  <!-- Center: Copper Brewing Kettle -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Kettle Lid/Top Dome -->
+    <path d="M38 38 C38 30, 62 30, 62 38 Z" fill="#B85C1C" stroke="#8C381E" stroke-width="2" />
+    <!-- Lid Handle -->
+    <path d="M46 27 H54 V30 H46 Z" fill="#8C381E" stroke="#8C381E" stroke-width="1.5" />
+    
+    <!-- Main Kettle Body -->
+    <path d="M34 38 H66 V60 C66 66, 34 66, 34 60 Z" fill="#B85C1C" stroke="#8C381E" stroke-width="2" fill-rule="evenodd" />
+
+    <!-- Kettle Thermometer/Gauge (Center Detail) -->
+    <circle cx="50" cy="49" r="6" fill="#FFFFFF" stroke="#8C381E" stroke-width="1.5" />
+    <line x1="50" y1="49" x2="53" y2="46" stroke="#8C381E" stroke-width="1.5" />
+    
+    <!-- Kettle Outlet Valve / Spigot (Bottom Left) -->
+    <path d="M34 56 H28 V60 H34" stroke="#8C381E" stroke-width="2" />
+    <line x1="28" y1="54" x2="28" y2="62" stroke="#8C381E" stroke-width="2" />
+  </g>
+
+  <!-- Organic Yeast/Carbonation Bubbles -->
+  <circle cx="43" cy="20" r="1.5" fill="#B85C1C" opacity="0.6" />
+  <circle cx="50" cy="17" r="2" fill="#B85C1C" opacity="0.8" />
+  <circle cx="57" cy="20" r="1.5" fill="#B85C1C" opacity="0.6" />
+</svg>
