@@ -280,6 +280,16 @@ strong, b, th, .fw-bold, .font-weight-bold, .fw-semibold, .fw-medium, .font-weig
   box-shadow: 0 8px 20px rgba(var(--primary-rgb), 0.15);
 }
 
+/* Button hover overrides inside primary colored background containers (e.g. Subscribe section) */
+html .bg-primary .btn-custom-primary:hover,
+html .bg-primary .btn-custom-primary:focus,
+html .bg-primary .btn-custom-secondary:hover,
+html .bg-primary .btn-custom-secondary:focus {
+  background-color: transparent !important;
+  color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+}
+
 /* Navigation overrides */
 .navbar-custom {
   background-color: var(--nav-footer-bg) !important;
@@ -1035,9 +1045,8 @@ footer.bg-dark .border-secondary {
   border: 1px solid var(--border-color);
   border-left: 4px solid var(--primary-color);
   border-radius: 6px;
-  padding: 1.75rem;
+  padding: 1.25rem 1.75rem;
   transition: all var(--transition-speed) ease;
-  height: 100%;
 }
 [data-theme="dark"] .faq-card {
   background-color: var(--bg-secondary);
@@ -1045,6 +1054,47 @@ footer.bg-dark .border-secondary {
 .faq-card:hover {
   border-color: var(--primary-color);
   box-shadow: 0 8px 25px rgba(var(--primary-rgb), 0.1);
+}
+
+.faq-toggle {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+  font-family: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+}
+
+.faq-toggle:focus {
+  outline: none;
+}
+
+.faq-icon {
+  font-size: 1.25rem;
+  color: var(--primary-color);
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
+
+.faq-card[data-expanded="true"] .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-collapse {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+.faq-body {
+  padding-top: 1rem;
 }
 
 /* Strict Layout Equal Height Standards */

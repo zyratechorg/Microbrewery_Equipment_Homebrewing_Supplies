@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initCountdown();
   initBrewCalculator();
   initBubbles();
+  initFAQ();
 });
 
 /* ==========================================
@@ -390,4 +391,52 @@ function initBubbles() {
     }
   });
 }
+
+/* ==========================================
+   12. FAQ Accordion / Dropdown Toggle
+   ========================================== */
+function initFAQ() {
+  const faqCards = document.querySelectorAll('.faq-card');
+  faqCards.forEach(card => {
+    const toggleBtn = card.querySelector('.faq-toggle');
+    const collapseEl = card.querySelector('.faq-collapse');
+    if (!toggleBtn || !collapseEl) return;
+
+    // Handle button click
+    toggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isExpanded = card.getAttribute('data-expanded') === 'true';
+
+      // Close other FAQs for accordion behavior
+      faqCards.forEach(otherCard => {
+        if (otherCard !== card && otherCard.getAttribute('data-expanded') === 'true') {
+          otherCard.setAttribute('data-expanded', 'false');
+          const otherToggle = otherCard.querySelector('.faq-toggle');
+          if (otherToggle) otherToggle.setAttribute('aria-expanded', 'false');
+          const otherCollapse = otherCard.querySelector('.faq-collapse');
+          if (otherCollapse) otherCollapse.style.maxHeight = '0px';
+        }
+      });
+
+      // Toggle current card
+      if (isExpanded) {
+        card.setAttribute('data-expanded', 'false');
+        toggleBtn.setAttribute('aria-expanded', 'false');
+        collapseEl.style.maxHeight = '0px';
+      } else {
+        card.setAttribute('data-expanded', 'true');
+        toggleBtn.setAttribute('aria-expanded', 'true');
+        collapseEl.style.maxHeight = collapseEl.scrollHeight + 'px';
+      }
+    });
+
+    // Make the card clickable to toggle as well, but only if click wasn't on standard nested interactive elements
+    card.addEventListener('click', (e) => {
+      if (e.target !== toggleBtn && !toggleBtn.contains(e.target) && !collapseEl.contains(e.target)) {
+        toggleBtn.click();
+      }
+    });
+  });
+}
+
 
