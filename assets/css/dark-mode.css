@@ -188,5 +188,12 @@
   opacity: 0.6;
 }
 
+[data-theme="dark"] .bg-secondary .btn-subscribe:hover,
+[data-theme="dark"] .bg-secondary .btn-subscribe:focus {
+  color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  background-color: transparent !important;
+}
+
 
 

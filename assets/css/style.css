@@ -725,14 +725,8 @@ footer.bg-dark .border-secondary {
    10. Newsletter & Subscribe Button Styling
    ========================================== */
 .subscribe-input {
-  height: 40px !important;
   border: 1px solid var(--nav-footer-border) !important;
   border-radius: 6px;
-}
-
-.subscribe-input.form-control-lg {
-  height: 48px !important;
-  min-height: 48px !important;
 }
 
 .subscribe-input:not(.bg-transparent) {
@@ -771,17 +765,11 @@ footer.bg-dark .border-secondary {
 }
 
 .btn-subscribe {
-  height: 40px !important;
   padding-top: 0 !important;
   padding-bottom: 0 !important;
   border: 1px solid var(--primary-color) !important;
   border-radius: 6px;
   transition: all var(--transition-speed) ease !important;
-}
-
-.btn-subscribe-lg {
-  height: 48px !important;
-  min-height: 48px !important;
 }
 
 .btn-subscribe:hover,
@@ -1122,13 +1110,20 @@ footer.bg-dark .border-secondary {
   text-align: start !important;
 }
 
-/* Force same height on all CTA buttons */
+/* Force same height on all form fields, inputs, selects, password toggles, and CTA/subscribe/action buttons */
 .btn-custom,
 .card-custom-cta .btn,
 .card-custom-cta a,
 .btn-custom-primary,
 .btn-custom-secondary,
-.btn-custom-outline {
+.btn-custom-outline,
+.form-control:not(textarea),
+.form-select,
+.subscribe-input,
+.btn-subscribe,
+.password-toggle-btn,
+.auth-card .btn,
+.auth-card .btn-custom {
   height: 52px !important;
   min-height: 52px !important;
   box-sizing: border-box !important;

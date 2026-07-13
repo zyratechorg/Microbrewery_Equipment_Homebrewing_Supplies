@@ -36,3 +36,20 @@
   left: auto;
   right: 10%;
 }
+
+/* Date input calendar icon alignment in RTL */
+[dir="rtl"] input[type="date"] {
+  position: relative !important;
+  direction: rtl !important;
+  padding-left: 40px !important;
+  padding-right: 12px !important;
+  text-align: right !important;
+}
+
+[dir="rtl"] input[type="date"]::-webkit-calendar-picker-indicator {
+  position: absolute !important;
+  left: 12px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+}
